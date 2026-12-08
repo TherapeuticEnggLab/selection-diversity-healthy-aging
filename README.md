@@ -58,5 +58,6 @@ Note that folder `2F` has been subdivided into two - `WO_Outlier` and `W_Outlier
 │
 ├── RCode_Diversity_Selection_Divergence.R              # Cross-cohort analysis pipeline
 ├── RCode_Pathways.R                                    # Community-level pathway analysis
+├── LICENSE 
 └── README.md
 ```
